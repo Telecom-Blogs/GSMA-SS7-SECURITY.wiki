@@ -12,7 +12,7 @@ SS7 facilitates the process of setting up and ending telephone calls. When you m
 
 **Routing:**
 
-One of the most critical functions of [SS7 Protocol]([(https://secgen.com/articles/ss7-Attacks-and-sim-cloning- separating-fact -from-fiction)]) is routing. It determines the best path for call setup and manages the transfer of calls between different network elements, ensuring efficient and accurate call routing.
+One of the most critical functions of [[SS7 Protocol]((https://secgen.com/articles/ss7-Attacks-and-sim-cloning- separating-fact -from-fiction)])] is routing. It determines the best path for call setup and manages the transfer of calls between different network elements, ensuring efficient and accurate call routing.
 
 **Number Translation:**
 
